@@ -51,7 +51,7 @@ PAGES = [
 CFG = {
     "title": "AETHERN® Brand Identity Guidelines",
     "mantra": "WELDED.",
-    "version": "SYSTEM v1.0",
+    "version": "SYSTEM v1.1",
     "copyright": "2026 AETHERN®. All geometry reserved.",
     "editBase": "https://github.com/logansolamanhermes/aethern/edit/main/content/",
     "feedback": "https://github.com/logansolamanhermes/aethern/issues/new?labels=feedback",

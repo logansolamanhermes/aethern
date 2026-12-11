@@ -1,6 +1,6 @@
 ---
 title: Overview & Contents
-updated: Source of record · v1.0
+updated: Source of record · v1.1
 file: index.md
 ---
 # OVERVIEW & CONTENTS
@@ -72,4 +72,5 @@ Every page reserves a fixed slot for its visual. Slots are listed here so the re
 
 ## CHANGE LOG
 
+- **v1.1** — Skin reskin: airy hairline skin — Mist ground, 1px rules, generous whitespace, Ice Blue hairline accents, thin elegant type, no hard fills. Content, structure and all 14 artworks unchanged.
 - **v1.0** — System published. Ten sections, fourteen artworks, zero-stitch minimalist / ultrasonically welded outerwear.

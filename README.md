@@ -36,7 +36,7 @@ tools/build_search.py   regenerates content/_search.json
    ```
    ---
    title: Section Title
-   updated: v1.0
+   updated: v1.1
    file: 04-typography.md
    ---
    ```
