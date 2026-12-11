@@ -1,27 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img">
-<rect width="1600" height="700" fill="#EAEAEA"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#7FB3D5">FIG 09.1 — CO-BRAND LOCKUP</text>
-<text x="64" y="120" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#121212" text-anchor="start" font-weight="400">CORRECT — HORIZONTAL</text>
-<circle cx="115" cy="189" r="35" fill="none" stroke="#121212" stroke-width="3"/>
-<text textLength="480" lengthAdjust="spacingAndGlyphs" x="170" y="222" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="96" letter-spacing="-3" fill="#121212" text-anchor="start" font-weight="700">AETHERN</text>
-<text x="662" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" fill="#121212">®</text>
-<rect x="700" y="145" width="2" height="90" fill="#121212"/>
-<text x="701" y="270" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" letter-spacing="1.5" fill="#67707A" text-anchor="middle" font-weight="400">1 PT · 1 RING-DIAMETER</text>
-<rect x="740" y="160" width="70" height="70" fill="none" stroke="#121212" stroke-width="2"/>
-<text x="830" y="215" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#121212" text-anchor="start" font-weight="700">PARTNER</text>
-<text x="64" y="320" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#67707A" text-anchor="start" font-weight="400">AETHERN AT 1.2X · PARTNER AT 1.0X · AETHERN FIRST, ALWAYS</text>
-<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#121212" text-anchor="start" font-weight="400">STACKED VARIANT — AETHERN TOP</text>
-<circle cx="88" cy="422" r="24" fill="none" stroke="#121212" stroke-width="3"/>
-<text x="130" y="446" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="64" letter-spacing="-3" fill="#121212" text-anchor="start" font-weight="700">AETHERN</text>
-<line x1="64" y1="480" x2="500" y2="480" stroke="#121212" stroke-width="1"/>
-<rect x="64" y="510" width="48" height="48" fill="none" stroke="#121212" stroke-width="2"/>
-<text x="130" y="544" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#121212" text-anchor="start" font-weight="700">PARTNER</text>
-<text x="900" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="400">EQUAL SIZING — PROHIBITED</text>
-<circle cx="924" cy="422" r="24" fill="none" stroke="#121212" stroke-width="3"/>
-<text x="960" y="446" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#121212" text-anchor="start" font-weight="700">AETHERN</text>
-<rect x="1300" y="410" width="40" height="40" fill="none" stroke="#121212" stroke-width="2"/>
-<text x="1350" y="444" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="48" letter-spacing="-3" fill="#121212" text-anchor="start" font-weight="700">PARTNER</text>
-<line x1="880" y1="400" x2="1536" y2="580" stroke="#B3402E" stroke-width="4"/>
-<text x="900" y="620" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" letter-spacing="1.5" fill="#B3402E" text-anchor="start" font-weight="400">PROHIBITED — EQUAL SIZING</text>
-<text x="64" y="680" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#67707A" text-anchor="start" font-weight="400">MIN. WIDTH 120 PX DIGITAL / 40 MM PRINT · CLEAR SPACE 1 RING-DIAMETER AROUND COMPOSITE</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="600" viewBox="0 0 1600 600" role="img">
+<rect width="1600" height="600" fill="#FFFFFF"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="3.5" fill="#7FB3D5">FIG 09.1 — CO-BRAND LOCKUP</text>
+<circle cx="300" cy="300" r="65" fill="none" stroke="#121212" stroke-width="7.8"/>
+<text x="380" y="340" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="110" letter-spacing="-3" fill="#121212" text-anchor="start" font-weight="300">AETHERN</text>
+<rect x="947" y="180" width="4" height="240" fill="#7FB3D5"/>
+<rect x="1027" y="220" width="420" height="160" fill="none" stroke="#8A97A3" stroke-width="1.5" stroke-dasharray="8 6"/>
+<text x="1237" y="290" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="20" letter-spacing="1.5" fill="#8A97A3" text-anchor="middle" font-weight="400">PARTNER</text>
+<text x="1237" y="320" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8A97A3" text-anchor="middle" font-weight="400">LOCKUP HERE</text>
+<text x="64" y="540" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8A97A3" text-anchor="start" font-weight="400">CO-BRAND · DIVIDER FULL CAP-HEIGHT · PARTNER NEVER ABOVE THE PORTAL</text>
 </svg>

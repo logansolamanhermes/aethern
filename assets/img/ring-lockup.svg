@@ -1,14 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500" role="img">
-<rect width="1600" height="500" fill="#EAEAEA"/>
-<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#7FB3D5">FIG 02.1 — PRIMARY HORIZONTAL LOCKUP</text>
-<rect x="215" y="68" width="1187" height="366" fill="none" stroke="#9AA2AB" stroke-width="1" stroke-dasharray="6 5"/>
-<text x="215" y="60" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#9AA2AB" text-anchor="start" font-weight="400">CLEAR SPACE — 1 RING-DIAMETER</text>
-<circle cx="398" cy="251" r="61" fill="none" stroke="#121212" stroke-width="7"/>
-<text textLength="760" lengthAdjust="spacingAndGlyphs" x="520" y="312" font-family="Archivo, 'Neue Haas Grotesk', 'Helvetica Neue', Arial, sans-serif" font-size="170" letter-spacing="-3" fill="#121212" text-anchor="start" font-weight="700">AETHERN</text>
-<text x="1296" y="222" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="42" fill="#121212">®</text>
-<line x1="459" y1="345" x2="520" y2="345" stroke="#7FB3D5" stroke-width="2"/><line x1="459" y1="339" x2="459" y2="351" stroke="#7FB3D5" stroke-width="2"/><line x1="520" y1="339" x2="520" y2="351" stroke="#7FB3D5" stroke-width="2"/>
-<text x="490" y="372" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#7FB3D5" text-anchor="middle" font-weight="400">0.5X</text>
-<line x1="300" y1="190" x2="300" y2="312" stroke="#7FB3D5" stroke-width="2"/><line x1="294" y1="190" x2="306" y2="190" stroke="#7FB3D5" stroke-width="2"/><line x1="294" y1="312" x2="306" y2="312" stroke="#7FB3D5" stroke-width="2"/>
-<text x="278" y="251" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#7FB3D5" text-anchor="middle" transform="rotate(-90 278 251)">1.0X = RING DIAMETER</text>
-<text x="64" y="478" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#67707A" text-anchor="start" font-weight="400">RING 0.5X LEFT OF WORDMARK · OPTICALLY CENTRED TO CAP-CENTRE · STROKE 0.06X · MIN. 16 PX / 6 MM</text>
+<rect width="1600" height="500" fill="#FFFFFF"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="14" letter-spacing="3.5" fill="#7FB3D5">FIG 02.1 — PRIMARY HORIZONTAL LOCKUP</text>
+<rect x="64" y="86" width="1472" height="330" fill="none" stroke="#D9DEE2" stroke-width="0.75"/>
+<circle cx="330" cy="250" r="75" fill="none" stroke="#121212" stroke-width="9.0"/>
+<text x="420" y="300" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="150" letter-spacing="-4" fill="#121212" text-anchor="start" font-weight="300">AETHERN</text>
+<text x="1146" y="200" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="40" fill="#121212">®</text>
+<line x1="330" y1="350" x2="420" y2="350" stroke="#7FB3D5" stroke-width="2"/><line x1="330" y1="344" x2="330" y2="356" stroke="#7FB3D5" stroke-width="2"/><line x1="420" y1="344" x2="420" y2="356" stroke="#7FB3D5" stroke-width="2"/><text x="375" y="374" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#7FB3D5" text-anchor="middle" font-weight="400">0.5X</text>
+<text x="64" y="478" font-family="'IBM Plex Mono', ui-monospace, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#8A97A3" text-anchor="start" font-weight="400">PORTAL 0.5X LEFT OF WORDMARK · OPTICALLY CENTRED TO CAP-CENTRE · MIN. 16 PX / 6 MM</text>
 </svg>
